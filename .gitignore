@@ -1,0 +1,13 @@
+# .claude 하위는 무시하되, 재사용 스킬만 추적
+.claude/*
+!.claude/skills/
+.vscode
+
+# 추출 산출물 (대용량 미디어/자막)
+audio/
+video/
+script/
+
+# STT 작업 로그
+stt_large.log
+stt_large.err
